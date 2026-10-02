@@ -42,17 +42,29 @@ Looking for a specific commit.... you can search the commit messages for a REGEX
 git log --grep='patternhere'
 ```
 
-To see all actions to a repo:
+If you want to reset to a particular commit. You can also use a combo of 2 commands:
+1. "git reflog"
+2. "git reset"
+* In this case, however, we don't use the Checksum value like before. This time, we use the HEAD reference points.
+
+Here's output of a sample "git reflog" command:
 ```
-git log
+[automation@control newrepo]$ git reflog
+08dd041 (HEAD -> main, j) HEAD@{0}: reset: moving to 08dd0411568d5e488ee2621d5b113e8f3460ab8b
+08dd041 (HEAD -> main, j) HEAD@{1}: Branch: renamed refs/heads/master to refs/heads/main
+08dd041 (HEAD -> main, j) HEAD@{3}: commit (initial): new repo first commit
+[automation@control newrepo]$
 ```
 
+Let's say that I wanted to revert back to the "new repo first commit" - basically reset the repo to original.
+I could do that like this:
+```
+git reset --hard HEAD@{3}
+```
+<b> Remember: The ``` --hard ``` option DELETES and PUTS files back the way they were at that point. So if you have changes, files that you want to keep - you better copy them outside of the repo for now.
 
 
 
-
- git reflog
-  752  git reset --hard HEAD@{5}
 
 
 
