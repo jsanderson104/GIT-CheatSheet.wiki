@@ -37,8 +37,19 @@ no changes added to commit (use "git add" and/or "git commit -a")
    BUT, there's a small problem with this... what if you didn't want to start tracking ALL of the files in that directory. Well now you are and have 
    potentially created another mess to clean up.
 
-2) Follow the steps below to do it on just the filenames we need.
-``` git add [newfilename]
-``` git rm [oldfilename] ```
-* ``` git status `` should now show that it was renamed.
+2) Follow the steps below to do it on just the filenames we need. <br>
+``` git add [newfilename] ``` <br>
+``` git rm [oldfilename] ``` <br>
+
+ ``` git status ``` should now show that it was renamed.
+
+```
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        renamed:    js.txt -> renamed.txt
+
+```
 
