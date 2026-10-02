@@ -12,11 +12,6 @@ This means, we need to have something to track. There's nothing to track in an e
 echo "HELLO WORLD!!" >> README.md
 ```
 
-Put the file (or directory with .) into our "GIT workspace" -aka- working stage
-```
-git add README.md
-```
-
 Now that we have something to track.. but just because we created a file in the "newrepo" directory doesn't mean it automatically started tracking your changes to THAT file. Let's run this command to see what "state" we're in as far as what GIT knows.
 ```
 git status
