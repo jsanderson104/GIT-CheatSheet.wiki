@@ -53,4 +53,4 @@ Changes to be committed:
 ```
 
 NOTE: If you move a file into a folder inside your repo (previously created or new folder, doesn't matter) the file is treated the same way as a rename.
-      You have to do a ``` git add directory/movedfile.txt ``` then a ``` git rm originalfile.txt ``` to make it happy again. Alternatively, you can go inside the directory where you moved the file to and do a generic ``` get add . ``` but we explained the caveats above with that. Up to you, really.
+      You have to do a ``` git add directory/movedfile.txt ``` then a ``` git rm originalfile.txt ``` to make it happy again. Alternatively, you can go inside the directory where you moved the file to and do a generic ``` get add . ``` but we explained the caveats above with that. <b>AGAIN, if you used the recommended ``` git mv ``` method then you wouldn't need to do these 2 additional steps for every file!
