@@ -9,7 +9,7 @@ Set our2 values, do the following.
 ```
 git config user.name "First Lastname"
 git config user.email "duh@duh.com"
-``
+```
 
 To set these values system-wide and not just in your profile/homedir you can use 
 ```
