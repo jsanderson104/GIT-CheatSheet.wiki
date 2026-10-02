@@ -75,4 +75,4 @@ git push --set-upstream origin main
 We're done.
 
 
-Notice how the push command only asks for credentials and already know what URL to use... That is what the "git remote add origin" command above does for us. It links the local repo to the remote repo.
+Notice how the push command only asks for credentials and already knew what URL to use... That is what the "git remote add origin" command above does for us. It links the local repo to the remote repo.
