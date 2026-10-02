@@ -10,6 +10,7 @@ Make a README.md file to start tracking and to have at least one file that could
 This means, we need to have something to track. There's nothing to track in an empty directory.
 ```
 echo "HELLO WORLD!!" >> README.md
+```
 
 Put the file (or directory with .) into our "GIT workspace" -aka- working stage
 ```
