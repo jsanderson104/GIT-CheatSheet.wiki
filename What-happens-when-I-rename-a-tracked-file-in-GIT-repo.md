@@ -9,8 +9,7 @@ git mv [oldfilename] [newfilename]
 Tadaah!! :)
 
 Ok. Since I'm a Linux geek at heart. He's the lengthy Linux way...
-So what it actually does is create a NEW file and copies the contents to it. 
-It then deletes the old file BUT once the commit occurs, GIT will realize that it's the same file and keep the history details, etc.
+So what it actually does is create a NEW <b> untracked</b> file. See below for the fix.
 
 ``` mv [oldname] [newname] ```
 
